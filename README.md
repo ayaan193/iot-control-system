@@ -4,6 +4,10 @@ A lightweight, secure command-and-control (C&C) framework designed for managing 
 
 The system features real-time command execution, system monitoring, latency logging, and simulation fallback for development on non-Pi hardware.
 
+<p align="center">
+  <img src="raspberry_pi.jpg" alt="Target Hardware: Raspberry Pi 4 Model B" width="300" />
+</p>
+
 ---
 
 ## Architecture Overview
